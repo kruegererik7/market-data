@@ -1,26 +1,26 @@
 group,ticker,name,as_of,ytd,3m,6m,3y_ann,5y_ann,10y_ann
-Sector,XLE,Energy,2026-12-10,40.94,-4.27,7.48,18.22,20.81,9.25
-Sector,XLP,Consumer Staples,2026-12-10,17.97,8.92,6.6,11.63,6.71,8.5
-Sector,XLV,Health Care,2026-12-10,17.49,8.85,18.5,12.66,7.68,11.92
-Sector,XLB,Materials,2026-12-10,11.11,-1.54,1.14,8.75,4.47,8.96
-Sector,XLRE,Real Estate,2026-12-10,10.07,1.59,-1.94,8.24,0.89,7.05
-Sector,XLK,Technology,2026-12-10,7.49,-16.65,-12.49,18.96,12.85,21.52
-Sector,XLI,Industrials,2026-12-10,5.57,-4.49,-3.75,15.85,10.7,11.64
-Sector,XLU,Utilities,2026-12-10,2.54,1.59,-1.2,13.94,7.58,9.38
-Sector,XLF,Financials,2026-12-10,1.04,-3.53,5.41,16.6,8.81,10.71
-Sector,XLY,Consumer Discretionary,2026-12-10,-3.63,2.37,1.19,10.63,3.07,11.63
-Sector,XLC,Communication Services,2026-12-10,-6.11,-1.44,-0.75,17.17,8.53,
-Asset Class,DBC,Commodities,2026-12-10,31.08,-12.82,0.48,13.33,10.63,8.31
-Asset Class,VNQ,REITs,2026-12-10,9.75,1.2,-1.63,8.3,0.7,5.39
-Asset Class,IWM,US Small Cap,2026-12-10,8.03,-7.95,-5.89,13.49,5.02,8.03
-Asset Class,IJH,US Mid Cap,2026-12-10,7.97,-3.98,-3.47,11.81,6.45,9.24
-Asset Class,EEM,Emerging Markets,2026-12-10,4.73,-14.93,-11.39,16.21,5.06,6.97
-Asset Class,EFA,Intl Developed,2026-12-10,4.2,-6.78,-1.49,13.95,7.84,8.46
-Asset Class,SPY,US Large Cap,2026-12-10,3.97,-6.94,-2.53,16.6,9.83,13.78
-Asset Class,BIL,Cash (T-Bills),2026-12-10,3.46,0.96,1.87,4.37,3.82,2.37
-Asset Class,BNDX,Intl Bonds (USD hedged),2026-12-10,1.76,2.74,1.49,3.48,0.38,1.89
-Asset Class,AGG,US Aggregate Bond,2026-12-10,-0.13,1.11,-0.19,3.67,-0.07,1.76
-Asset Class,TIP,TIPS,2026-12-10,-0.39,-0.44,-1.4,3.28,-0.09,2.43
-Asset Class,HYG,High Yield,2026-12-10,-0.51,-1.96,-1.55,6.14,3.14,4.1
-Asset Class,TLT,Long Treasury (20+ yr),2026-12-10,-2.38,2.19,-1.61,-0.61,-8.0,-0.74
-Asset Class,GLD,Gold,2026-12-10,-14.68,-14.69,-9.73,22.13,15.21,11.84
+Sector,XLE,Energy,2026-12-11,34.17,-9.17,4.34,16.24,19.63,8.71
+Sector,XLV,Health Care,2026-12-11,17.37,8.94,17.43,12.38,7.66,11.91
+Sector,XLP,Consumer Staples,2026-12-11,17.15,7.78,6.12,11.02,6.56,8.42
+Sector,XLB,Materials,2026-12-11,11.36,-1.69,-1.84,8.58,4.52,8.98
+Sector,XLRE,Real Estate,2026-12-11,10.58,1.19,-1.33,8.29,0.98,7.1
+Sector,XLK,Technology,2026-12-11,8.8,-16.74,-14.61,19.1,13.12,21.66
+Sector,XLI,Industrials,2026-12-11,6.26,-4.87,-6.15,15.73,10.84,11.71
+Sector,XLF,Financials,2026-12-11,0.37,-4.8,3.94,16.11,8.67,10.64
+Sector,XLU,Utilities,2026-12-11,-0.02,-0.64,-3.78,12.74,7.04,9.1
+Sector,XLY,Consumer Discretionary,2026-12-11,-2.87,2.27,-0.47,10.82,3.24,11.72
+Sector,XLC,Communication Services,2026-12-11,-4.87,-1.11,-0.43,17.99,8.82,
+Asset Class,DBC,Commodities,2026-12-11,28.49,-13.36,-0.42,12.71,10.18,8.1
+Asset Class,VNQ,REITs,2026-12-11,10.25,0.93,-1.11,8.36,0.8,5.44
+Asset Class,IJH,US Mid Cap,2026-12-11,8.06,-4.65,-5.76,11.65,6.47,9.25
+Asset Class,IWM,US Small Cap,2026-12-11,7.67,-8.64,-8.9,13.29,4.95,7.99
+Asset Class,EEM,Emerging Markets,2026-12-11,5.28,-15.54,-14.67,16.18,5.17,7.03
+Asset Class,SPY,US Large Cap,2026-12-11,4.23,-7.49,-3.92,16.54,9.88,13.81
+Asset Class,EFA,Intl Developed,2026-12-11,4.13,-7.74,-4.52,13.84,7.82,8.45
+Asset Class,BIL,Cash (T-Bills),2026-12-11,3.49,0.96,1.9,4.37,3.82,2.38
+Asset Class,BNDX,Intl Bonds (USD hedged),2026-12-11,1.95,2.89,1.09,3.56,0.42,1.91
+Asset Class,AGG,US Aggregate Bond,2026-12-11,-0.03,1.29,-0.66,3.7,-0.05,1.77
+Asset Class,HYG,High Yield,2026-12-11,-0.28,-1.71,-1.9,6.25,3.19,4.12
+Asset Class,TIP,TIPS,2026-12-11,-0.44,-0.03,-1.8,3.33,-0.1,2.43
+Asset Class,TLT,Long Treasury (20+ yr),2026-12-11,-2.1,2.37,-2.6,-0.44,-7.95,-0.71
+Asset Class,GLD,Gold,2026-12-11,-14.01,-14.54,-11.79,22.9,15.39,11.93
